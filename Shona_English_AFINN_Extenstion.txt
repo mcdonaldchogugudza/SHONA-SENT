@@ -593,7 +593,6 @@ kunge	1
 kungwara	1
 kungwarira	1
 kunhuwa	-1
-kunhuwa 	-1
 kunonoka	-1
 kununurwa	1
 kunyadziswa	-1
@@ -1116,7 +1115,6 @@ tariro	1
 tarisiro	1
 taura zvisirizvo	-1
 tenda	1
-tenda 	1
 tengesa	-1
 tichitambudza	-1
 tsaona	-1
