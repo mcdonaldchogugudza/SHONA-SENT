@@ -1,5 +1,5 @@
 {
-  "AFINN-en-165 (1).txt": {
+  "AFINN-en-165.txt": {
     "entries": 3382,
     "polarity": {
       "-1": 2204,
@@ -78,7 +78,7 @@
       ]
     ]
   },
-  "Shona_English_AFINN_Extenstion (1).txt": {
+  "Shona_English_AFINN_Extenstion.txt": {
     "entries": 4809,
     "polarity": {
       "1": 1709,

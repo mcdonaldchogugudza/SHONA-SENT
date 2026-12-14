@@ -3,7 +3,7 @@ from pathlib import Path
 from collections import Counter
 from sklearn.metrics import classification_report, confusion_matrix
 p=Path(__file__).resolve().parent
-files=['AFINN-en-165 (1).txt','Shona_English_AFINN_Extenstion (1).txt']
+files=['AFINN-en-165.txt','Shona_English_AFINN_Extenstion.txt']
 def load(f):
  rows=[(u.normalize('NFKC',a.strip()).lower(),int(b)) for a,b in (l.rsplit('\t',1) for l in f.read_text(encoding='utf-8-sig').splitlines() if l.strip())]; return dict(rows)
 def tokens(t):
