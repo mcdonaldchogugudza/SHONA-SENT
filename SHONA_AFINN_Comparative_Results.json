@@ -1,0 +1,166 @@
+{
+  "AFINN-en-165 (1).txt": {
+    "entries": 3382,
+    "polarity": {
+      "-1": 2204,
+      "1": 1176,
+      "0": 2
+    },
+    "sha256": "3a06ace6047b203fc1adff0dd3d498ff68528d9206b84242fbce4fc2083a389b",
+    "posts": 39666,
+    "covered": 10304,
+    "polar": 10304,
+    "tokens": 525119,
+    "hits": 16223,
+    "distinct": 1450,
+    "domains": {
+      "education": {
+        "sum": 3475,
+        "count": 14896
+      },
+      "government": {
+        "sum": 2187,
+        "count": 8103
+      },
+      "healthcare": {
+        "sum": 4642,
+        "count": 16667
+      }
+    },
+    "metrics": {
+      "-1": {
+        "precision": 0.7691929133858267,
+        "recall": 0.4361657597321055,
+        "f1-score": 0.5566734930104176,
+        "support": 7167.0
+      },
+      "0": {
+        "precision": 0.7067234660854633,
+        "recall": 0.9500155369112621,
+        "f1-score": 0.8105057849987691,
+        "support": 22527.0
+      },
+      "1": {
+        "precision": 0.8592105263157894,
+        "recall": 0.458383473726434,
+        "f1-score": 0.5978289301595605,
+        "support": 9972.0
+      },
+      "accuracy": 0.7335753542076338,
+      "macro avg": {
+        "precision": 0.77837563526236,
+        "recall": 0.6148549234566005,
+        "f1-score": 0.655002736056249,
+        "support": 39666.0
+      },
+      "weighted avg": {
+        "precision": 0.7563457999083473,
+        "recall": 0.7335753542076338,
+        "f1-score": 0.7111756374382109,
+        "support": 39666.0
+      }
+    },
+    "confusion": [
+      [
+        3126,
+        3815,
+        226
+      ],
+      [
+        603,
+        21401,
+        523
+      ],
+      [
+        335,
+        5066,
+        4571
+      ]
+    ]
+  },
+  "Shona_English_AFINN_Extenstion (1).txt": {
+    "entries": 4809,
+    "polarity": {
+      "1": 1709,
+      "-1": 3084,
+      "0": 16
+    },
+    "sha256": "9a55a46f6085e7e82e6f550f9b472e5bab974327618c141d0d54e7bca2a47100",
+    "posts": 39666,
+    "covered": 19736,
+    "polar": 19702,
+    "tokens": 525119,
+    "hits": 37068,
+    "distinct": 2309,
+    "domains": {
+      "education": {
+        "sum": 6974,
+        "count": 14896
+      },
+      "government": {
+        "sum": 4842,
+        "count": 8103
+      },
+      "healthcare": {
+        "sum": 7920,
+        "count": 16667
+      }
+    },
+    "metrics": {
+      "-1": {
+        "precision": 0.8602649006622517,
+        "recall": 0.9062369192130598,
+        "f1-score": 0.8826527145478018,
+        "support": 7167.0
+      },
+      "0": {
+        "precision": 0.9431727086487931,
+        "recall": 0.9401163048785901,
+        "f1-score": 0.9416420266334674,
+        "support": 22527.0
+      },
+      "1": {
+        "precision": 0.903436141585593,
+        "recall": 0.8753509827517048,
+        "f1-score": 0.8891718447590914,
+        "support": 9972.0
+      },
+      "accuracy": 0.9177129027378611,
+      "macro avg": {
+        "precision": 0.9022912502988794,
+        "recall": 0.9072347356144516,
+        "f1-score": 0.9044888619801202,
+        "support": 39666.0
+      },
+      "weighted avg": {
+        "precision": 0.9182028778971727,
+        "recall": 0.9177129027378611,
+        "f1-score": 0.917792658071746,
+        "support": 39666.0
+      }
+    },
+    "confusion": [
+      [
+        6495,
+        442,
+        230
+      ],
+      [
+        646,
+        21178,
+        703
+      ],
+      [
+        409,
+        834,
+        8729
+      ]
+    ]
+  },
+  "overlap": {
+    "shared": 3382,
+    "original_only": 0,
+    "extension_only": 1427,
+    "same_sign": 3380
+  }
+}
